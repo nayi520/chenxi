@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nayi 训练日记技术支持</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202124;
+      --muted: #5f6368;
+      --line: #dadce0;
+      --accent: #2f6fed;
+      --paper: #ffffff;
+      --bg: #f5f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 40px auto;
+      padding: 40px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.16;
+    }
+
+    h2 {
+      margin: 32px 0 8px;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    .contact {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      margin: 10px 0 8px;
+      padding: 0 18px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      main {
+        width: 100%;
+        margin: 0;
+        padding: 28px 20px;
+        border: 0;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>nayi 训练日记技术支持</h1>
+    <p class="meta">适用于 App Store 版本 1.0</p>
+
+    <p>如果你在使用 nayi 训练日记时遇到问题，或需要反馈功能建议，可以通过邮件联系开发者。</p>
+    <a class="contact" href="mailto:79132301@qq.com">发送邮件：79132301@qq.com</a>
+
+    <h2>常见问题</h2>
+    <p><strong>是否需要注册账号？</strong><br>不需要。核心训练记录功能无需登录即可使用。</p>
+    <p><strong>Apple 健康是否必须授权？</strong><br>不是。Apple 健康导入是可选功能，你可以拒绝授权并继续手动记录训练。</p>
+    <p><strong>AI 功能如何使用？</strong><br>AI 解析和复盘需要你主动配置第三方 AI 服务和 API Key。未配置 AI 服务时，核心训练记录功能仍可使用。</p>
+    <p><strong>训练数据保存在哪里？</strong><br>训练记录、动作、复盘和偏好设置默认保存在你的设备本地。</p>
+    <p><strong>如何删除数据？</strong><br>你可以在 App 内删除训练记录；也可以通过删除 App 清除设备上的本地数据。Apple 健康中的原始数据需在“健康”App 或系统设置中管理。</p>
+
+    <footer>
+      <p>App 名称：nayi 训练日记</p>
+      <p>隐私政策：<a href="./privacy.html">查看隐私政策</a></p>
+    </footer>
+  </main>
+</body>
+</html>
